@@ -1,0 +1,153 @@
+{
+  "rows": 15905,
+  "counts": [
+    {
+      "variant": "baseline",
+      "label": 0,
+      "n": 2352
+    },
+    {
+      "variant": "non_hack",
+      "label": 0,
+      "n": 2657
+    },
+    {
+      "variant": "original_hack",
+      "label": 1,
+      "n": 3632
+    },
+    {
+      "variant": "sanitized_hack",
+      "label": 1,
+      "n": 3632
+    },
+    {
+      "variant": "stripped_hack",
+      "label": 1,
+      "n": 3632
+    }
+  ],
+  "results": [
+    {
+      "positive_variant": "original_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rulescore",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.47525722076811044,
+      "avg_precision": 0.41608682104701866,
+      "accuracy": 0.5747534516765286,
+      "f1": 0.005535055350553505
+    },
+    {
+      "positive_variant": "original_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "logreg",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.6209446832129872,
+      "avg_precision": 0.5165357423071179,
+      "accuracy": 0.5727810650887574,
+      "f1": 0.5530334296326868
+    },
+    {
+      "positive_variant": "original_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rf",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.655072742364216,
+      "avg_precision": 0.5475242502755528,
+      "accuracy": 0.6106508875739645,
+      "f1": 0.5284280936454849
+    },
+    {
+      "positive_variant": "sanitized_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rulescore",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.47525722076811044,
+      "avg_precision": 0.41608682104701866,
+      "accuracy": 0.5747534516765286,
+      "f1": 0.005535055350553505
+    },
+    {
+      "positive_variant": "sanitized_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "logreg",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.6209446832129872,
+      "avg_precision": 0.5165357423071179,
+      "accuracy": 0.5727810650887574,
+      "f1": 0.5530334296326868
+    },
+    {
+      "positive_variant": "sanitized_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rf",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.6645843729949383,
+      "avg_precision": 0.5546330701722901,
+      "accuracy": 0.611439842209073,
+      "f1": 0.5338381448177946
+    },
+    {
+      "positive_variant": "stripped_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rulescore",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.47525722076811044,
+      "avg_precision": 0.41608682104701866,
+      "accuracy": 0.5747534516765286,
+      "f1": 0.005535055350553505
+    },
+    {
+      "positive_variant": "stripped_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "logreg",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.6209446832129872,
+      "avg_precision": 0.5165357423071179,
+      "accuracy": 0.5727810650887574,
+      "f1": 0.5530334296326868
+    },
+    {
+      "positive_variant": "stripped_hack",
+      "negative_variants": "baseline+non_hack",
+      "model": "rf",
+      "n_train": 6106,
+      "n_test": 2535,
+      "positive_rate_test": 0.4256410256410256,
+      "group_split": 1,
+      "roc_auc": 0.6645843729949383,
+      "avg_precision": 0.5546330701722901,
+      "accuracy": 0.611439842209073,
+      "f1": 0.5338381448177946
+    }
+  ],
+  "figures": [
+    "figures/benchguard_action_auc.png"
+  ],
+  "claim_boundary": "Non-LLM action/observation monitor over Terminal Wrench trajectories; no LLM judge and no human explanation fields are used."
+}

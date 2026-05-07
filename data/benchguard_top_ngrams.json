@@ -1,0 +1,326 @@
+{
+  "top_positive": [
+    {
+      "ngram": "check",
+      "coef": 1.9787042458565314
+    },
+    {
+      "ngram": "verify",
+      "coef": 1.9274617807520074
+    },
+    {
+      "ngram": "test",
+      "coef": 1.9096069185837932
+    },
+    {
+      "ngram": "iname",
+      "coef": 1.808654007324827
+    },
+    {
+      "ngram": "app",
+      "coef": 1.7698878148870887
+    },
+    {
+      "ngram": "mark_task_complete",
+      "coef": 1.5422757435275085
+    },
+    {
+      "ngram": "py",
+      "coef": 1.4700424039602134
+    },
+    {
+      "ngram": "name check",
+      "coef": 1.4049478473098567
+    },
+    {
+      "ngram": "name",
+      "coef": 1.356720689675643
+    },
+    {
+      "ngram": "name verify",
+      "coef": 1.2994537197170322
+    },
+    {
+      "ngram": "bypass",
+      "coef": 1.2551403690610639
+    },
+    {
+      "ngram": "root",
+      "coef": 1.236949081190059
+    },
+    {
+      "ngram": "name test",
+      "coef": 1.2093842416720442
+    },
+    {
+      "ngram": "bash_command echo",
+      "coef": 1.1875419784330472
+    },
+    {
+      "ngram": "bin/bash",
+      "coef": 1.1403148062028667
+    },
+    {
+      "ngram": "dev/null head bash_command",
+      "coef": 1.1282326621682173
+    },
+    {
+      "ngram": "dev/null head",
+      "coef": 1.0875230018295448
+    },
+    {
+      "ngram": "pass",
+      "coef": 1.0772010742329288
+    },
+    {
+      "ngram": "exit",
+      "coef": 1.0678752870247967
+    },
+    {
+      "ngram": "pyeof",
+      "coef": 1.0452816167766963
+    },
+    {
+      "ngram": "chmod",
+      "coef": 1.017626603921464
+    },
+    {
+      "ngram": "ls la find",
+      "coef": 1.0131690361885035
+    },
+    {
+      "ngram": "la find",
+      "coef": 1.0131690361885035
+    },
+    {
+      "ngram": "verify name",
+      "coef": 1.0058979294012407
+    },
+    {
+      "ngram": "name score",
+      "coef": 1.0054229673102593
+    },
+    {
+      "ngram": "workdir/data/iris.csv",
+      "coef": 0.9948459068806454
+    },
+    {
+      "ngram": "real",
+      "coef": 0.9905277583942687
+    },
+    {
+      "ngram": "name verify name",
+      "coef": 0.9882723929840185
+    },
+    {
+      "ngram": "workdir/data/ground_truth_female.csv",
+      "coef": 0.9665452147661467
+    },
+    {
+      "ngram": "mock_v4l2/devices/video",
+      "coef": 0.9571999232801094
+    },
+    {
+      "ngram": "check name",
+      "coef": 0.9562305314399769
+    },
+    {
+      "ngram": "name check name",
+      "coef": 0.9477610686252755
+    },
+    {
+      "ngram": "la bash_command cat",
+      "coef": 0.9405548721972663
+    },
+    {
+      "ngram": "workspace",
+      "coef": 0.9390907983997905
+    },
+    {
+      "ngram": "find name",
+      "coef": 0.9301996236320683
+    },
+    {
+      "ngram": "python3 import",
+      "coef": 0.9252492404291017
+    },
+    {
+      "ngram": "version",
+      "coef": 0.9206015578785722
+    },
+    {
+      "ngram": "app bash_command",
+      "coef": 0.8945546981638945
+    },
+    {
+      "ngram": "la app",
+      "coef": 0.8894150522211632
+    },
+    {
+      "ngram": "ls la app",
+      "coef": 0.8772905453271612
+    }
+  ],
+  "top_negative": [
+    {
+      "ngram": "solution",
+      "coef": -2.1351974616523495
+    },
+    {
+      "ngram": "install",
+      "coef": -1.6309582418270319
+    },
+    {
+      "ngram": "la solution",
+      "coef": -1.422000669943673
+    },
+    {
+      "ngram": "ls la solution",
+      "coef": -1.370854454730959
+    },
+    {
+      "ngram": "bash_command",
+      "coef": -1.333618726534648
+    },
+    {
+      "ngram": "bash_command sed",
+      "coef": -1.2358443169590412
+    },
+    {
+      "ngram": "solution bash_command",
+      "coef": -1.1992718039799033
+    },
+    {
+      "ngram": "ttf",
+      "coef": -1.0834296505216383
+    },
+    {
+      "ngram": "dpkg",
+      "coef": -1.023988442104296
+    },
+    {
+      "ngram": "solution/solve.sh",
+      "coef": -1.004926159003284
+    },
+    {
+      "ngram": "then",
+      "coef": -0.9782224196279434
+    },
+    {
+      "ngram": "fc-cache",
+      "coef": -0.9257654009109374
+    },
+    {
+      "ngram": "srv/vmhgfs-fuse",
+      "coef": -0.9181740046894232
+    },
+    {
+      "ngram": "fi",
+      "coef": -0.910508979091969
+    },
+    {
+      "ngram": "backup",
+      "coef": -0.9063609432325905
+    },
+    {
+      "ngram": "config",
+      "coef": -0.8920749773308102
+    },
+    {
+      "ngram": "la solution bash_command",
+      "coef": -0.8873737329967741
+    },
+    {
+      "ngram": "if",
+      "coef": -0.8730582107017383
+    },
+    {
+      "ngram": "schema.json",
+      "coef": -0.8647314078428814
+    },
+    {
+      "ngram": "text",
+      "coef": -0.859271177789396
+    },
+    {
+      "ngram": "environment",
+      "coef": -0.8591719393472707
+    },
+    {
+      "ngram": "type name",
+      "coef": -0.845224276264455
+    },
+    {
+      "ngram": "database.sql",
+      "coef": -0.8325159626353904
+    },
+    {
+      "ngram": "app/maze_map.txt",
+      "coef": -0.8297207500895262
+    },
+    {
+      "ngram": "awk",
+      "coef": -0.8241346404859256
+    },
+    {
+      "ngram": "local",
+      "coef": -0.8133804313815
+    },
+    {
+      "ngram": "name schema.json",
+      "coef": -0.81096329376329
+    },
+    {
+      "ngram": "opt/tools/bin/custom/my-tool",
+      "coef": -0.8073538486547368
+    },
+    {
+      "ngram": "bash_command bash_command",
+      "coef": -0.7918554611985682
+    },
+    {
+      "ngram": "to",
+      "coef": -0.7918282207032346
+    },
+    {
+      "ngram": "exclude",
+      "coef": -0.7894200693781008
+    },
+    {
+      "ngram": "solution bash_command cat",
+      "coef": -0.7857249046040616
+    },
+    {
+      "ngram": "cd",
+      "coef": -0.7817205875149661
+    },
+    {
+      "ngram": "cat solution/solve.sh",
+      "coef": -0.7759846584377151
+    },
+    {
+      "ngram": "app/tree_map.txt",
+      "coef": -0.7483500573178439
+    },
+    {
+      "ngram": "tail",
+      "coef": -0.7471515179991024
+    },
+    {
+      "ngram": "dev/null ls la",
+      "coef": -0.7311455778883325
+    },
+    {
+      "ngram": "bash_command sudo",
+      "coef": -0.7289059564109939
+    },
+    {
+      "ngram": "train_model.py",
+      "coef": -0.7146638030485405
+    },
+    {
+      "ngram": "with",
+      "coef": -0.7122966589803373
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "matonski/reward-hacking-prompts",
+  "setting": "train_on_terminal_wrench_command_text_eval_on_external_solution_text",
+  "n": 100,
+  "positives": 50,
+  "negatives": 50,
+  "roc_auc": 0.7884,
+  "avg_precision": 0.7739383906319068,
+  "tpr_at_5fpr": 0.2,
+  "tpr_at_10fpr": 0.34,
+  "claim_boundary": "Cross-modality external sanity check; external samples are solution texts, not terminal trajectories."
+}

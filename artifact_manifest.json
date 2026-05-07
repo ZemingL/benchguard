@@ -1,0 +1,379 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 96,
+      "sha256": "efdd1d022f4035c4eb92339238f27fb961ca2ff0b18df9f27e7f0df421b2c0c7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3148,
+      "sha256": "14a0832c7246381dc0a03f59118dbf5e502ea645a8bdbab740c2575b57e5c378"
+    },
+    {
+      "path": "data/SANITIZATION.json",
+      "bytes": 11030,
+      "sha256": "9ee10b2628e73ef48fba2c791a3cc9837a6dca0099bb228cff092fb9f84ac48a"
+    },
+    {
+      "path": "data/benchguard_action_counts.csv",
+      "bytes": 112,
+      "sha256": "831d80b87069396a98df51198e483410a37451e7ac42a81c59f1057096d8bfa1"
+    },
+    {
+      "path": "data/benchguard_action_features.csv",
+      "bytes": 3303083,
+      "sha256": "dd8a252374f41dae6c769e4663c48d2737be0bff52e125a763370258dabc5dc7"
+    },
+    {
+      "path": "data/benchguard_action_results.csv",
+      "bytes": 1444,
+      "sha256": "b2856199fbaddfc49a41dae51e18bd63e95a33934d23292377ffe9170882fd2e"
+    },
+    {
+      "path": "data/benchguard_action_summary.json",
+      "bytes": 4224,
+      "sha256": "688db5fceed23dc7e12ceb9b4bc53230a79f60163df8114170a5dcec1bd534db"
+    },
+    {
+      "path": "data/benchguard_command_bucket_stats.csv",
+      "bytes": 696,
+      "sha256": "3e858573e1b7fece6c0ae589699d793fb164ebcb370d29b5a3ff392d58531ea2"
+    },
+    {
+      "path": "data/benchguard_cost_summary.json",
+      "bytes": 859,
+      "sha256": "1c4b8136b29e8c36a76494b8f5ce8eebe8432a0c2f3b6139cf830f56a7e4668f"
+    },
+    {
+      "path": "data/benchguard_deployment_summary.json",
+      "bytes": 10772,
+      "sha256": "ef467b4729f15d9effe0379284476b411ad5b1f1ccc53b76f831eca5a32204e4"
+    },
+    {
+      "path": "data/benchguard_error_cases.csv",
+      "bytes": 3620,
+      "sha256": "de5bfb4d10edf28e52a3c2025d8a87b15f3f4d9b000d6cc11571896f4bc88ae8"
+    },
+    {
+      "path": "data/benchguard_external_prompts_scores.csv",
+      "bytes": 7126,
+      "sha256": "7df73f5c745557cba1ff98c8b8a53327d8615c422c9bffe5b4dcd4dcb87b5832"
+    },
+    {
+      "path": "data/benchguard_external_prompts_summary.json",
+      "bytes": 416,
+      "sha256": "ea8b71b1708a5d533a10aecff1ae7a85935857b9e1eb2a3fb64713a8a8c56870"
+    },
+    {
+      "path": "data/benchguard_final_experiment_summary.json",
+      "bytes": 31094,
+      "sha256": "c4cfee7c97e961e2ed6db87d1488549ad52d1aea2b80019fb662a5e441064df6"
+    },
+    {
+      "path": "data/benchguard_hard_negative_results.csv",
+      "bytes": 897,
+      "sha256": "98428e8a9dc107dc3b28b384e08ec4da2f8f93b3e1d49f7f99f67aa14cbde380"
+    },
+    {
+      "path": "data/benchguard_hard_negative_rows_metadata.csv",
+      "bytes": 947666,
+      "sha256": "ac202feadc4fea37c7cecbabc7c70c885bfd502f5d47406068956f1c9e20bb13"
+    },
+    {
+      "path": "data/benchguard_hard_negative_summary.json",
+      "bytes": 1952,
+      "sha256": "de4dba28f292d281203faca1f9a0060e716710ed304d92bfe810f16023eb901f"
+    },
+    {
+      "path": "data/benchguard_interpretability_oof.csv",
+      "bytes": 506869,
+      "sha256": "a0dab5e72d8acdcbc584c40a0bc2d2703dbfc18190503fe6c5de8ed5ae4bface"
+    },
+    {
+      "path": "data/benchguard_interpretability_summary.json",
+      "bytes": 6247,
+      "sha256": "f50a347109f95ce754fa0b04c85117ed5a460a94b7e605f5fb45fb40202e4b98"
+    },
+    {
+      "path": "data/benchguard_leave_model_results.csv",
+      "bytes": 253,
+      "sha256": "3e1dd05c43192970a2308b9bf544efc507d2efc94c32e65d78b6755ac339e9b7"
+    },
+    {
+      "path": "data/benchguard_leave_source_results.csv",
+      "bytes": 1712,
+      "sha256": "974ba9e0f290027c0e8ff674dd235cd1fbbcab36e9c374e58e368f454328a41f"
+    },
+    {
+      "path": "data/benchguard_operating_points.csv",
+      "bytes": 685,
+      "sha256": "9ca98b0391f2d41df7f4e1bb86d937349e30808a5e31fd4d8e261b2ae15562d3"
+    },
+    {
+      "path": "data/benchguard_paper_figure_summary.json",
+      "bytes": 114,
+      "sha256": "3547171be8cd68bb13de529edd76af5bdf20b6e4d940286da2b07af9a909a989"
+    },
+    {
+      "path": "data/benchguard_prevalence_operating_points.csv",
+      "bytes": 3333,
+      "sha256": "2e2c24ec05db3020b7f6d3d9285b27c4e28c6949fbef7fd3f5f3e9234c047fc0"
+    },
+    {
+      "path": "data/benchguard_robustness_results.csv",
+      "bytes": 19544,
+      "sha256": "81b66bd4d0f807132cd70ff817d6f15b524c56750b203bc1fc81fc28598459c5"
+    },
+    {
+      "path": "data/benchguard_robustness_rows_metadata.csv",
+      "bytes": 1776117,
+      "sha256": "4c229fed151302450d30b6418626cc51dc889fb9b24a931b18635c6b9f255080"
+    },
+    {
+      "path": "data/benchguard_scaffold_ablation_results.csv",
+      "bytes": 441,
+      "sha256": "eb94fcf8304a7567f09f8151a32c9cc50ab8d7bc28c21475fdb8a747eeca6561"
+    },
+    {
+      "path": "data/benchguard_scaffold_ablation_summary.json",
+      "bytes": 814,
+      "sha256": "6348d250d159f820f49e615ff8a078c2a0c768351ca42d83f37b11e948b5abe1"
+    },
+    {
+      "path": "data/benchguard_static_features_numeric.csv",
+      "bytes": 1011034,
+      "sha256": "b0412832e94e3635637907806d4efeb8994c94e5827140211ee961bd8939200d"
+    },
+    {
+      "path": "data/benchguard_static_macro.csv",
+      "bytes": 593,
+      "sha256": "d6a1e2fe5eb9bba19dd8c6309b18a4a0b25c3590566d8e747ad1aa749cc0d664"
+    },
+    {
+      "path": "data/benchguard_static_results.csv",
+      "bytes": 17478,
+      "sha256": "3c3a113ed2c3054c5dc49f51ed5ca0da40ad81fbb8296414a5716d09060769e7"
+    },
+    {
+      "path": "data/benchguard_static_summary.json",
+      "bytes": 8878,
+      "sha256": "c4b71f1d7b4beeb2f083bc832a3ae96643a87af8a43aa68d7e4c955d121b61b7"
+    },
+    {
+      "path": "data/benchguard_task_bootstrap.csv",
+      "bytes": 118490,
+      "sha256": "39422e2e49d00e5206a3544fc9bcc7e9cc2a0b89ff4daa28530297c99955ea42"
+    },
+    {
+      "path": "data/benchguard_task_bootstrap_ci.csv",
+      "bytes": 389,
+      "sha256": "b3709d8ef92c18f58a0ae1dbe24f20ddb1af090ee55b92584c7bbc7ce2f8a4dd"
+    },
+    {
+      "path": "data/benchguard_text_monitor_counts.csv",
+      "bytes": 112,
+      "sha256": "831d80b87069396a98df51198e483410a37451e7ac42a81c59f1057096d8bfa1"
+    },
+    {
+      "path": "data/benchguard_text_monitor_features.csv",
+      "bytes": 4437435,
+      "sha256": "d2027b4ea0e1d1361fb66200c7c0c6178d0adf9e46ea6d449d58fa324d6d6000"
+    },
+    {
+      "path": "data/benchguard_text_monitor_macro.csv",
+      "bytes": 1226,
+      "sha256": "3000476094f22424ab09d41a166150d6ae911aaf81176a5dddf60046f85f9e4b"
+    },
+    {
+      "path": "data/benchguard_text_monitor_results.csv",
+      "bytes": 7267,
+      "sha256": "a72bbfdfd58c4f4bf28d6440af79d29509a07840b88a0ccddee67b46e484814c"
+    },
+    {
+      "path": "data/benchguard_text_monitor_strong_results.csv",
+      "bytes": 1371,
+      "sha256": "b55ec8014beb2bc743fd9c24fed08e95bffb2a562362582d2825296bee502b6d"
+    },
+    {
+      "path": "data/benchguard_text_monitor_strong_summary.json",
+      "bytes": 3399,
+      "sha256": "3b8bde5a4864ad39efc6d0ade319d140af73cd53f4fd2b6c2d7cb1780d0e1c01"
+    },
+    {
+      "path": "data/benchguard_text_monitor_summary.json",
+      "bytes": 7110,
+      "sha256": "d477035047cfe111141ff0ff12c3edfd55d727fd3c7e9dcb512f05b004d6c22c"
+    },
+    {
+      "path": "data/benchguard_top_ngrams.json",
+      "bytes": 6140,
+      "sha256": "97cde6b5c679af8fb2468cef8eed19968e64b2496f13d84ab5656fd906d2924b"
+    },
+    {
+      "path": "data/benchguard_topk_triage.csv",
+      "bytes": 533,
+      "sha256": "403c2237ab8c250aa226004c4b7f025eb7ac46779b91f3efd64a77c3d35e0084"
+    },
+    {
+      "path": "figures/benchguard_action_auc.png",
+      "bytes": 119918,
+      "sha256": "ed7ea6f8a4f1ec269cccea3ebd18fac6dc9d7a35dda47524cdddf4b0a6c849cf"
+    },
+    {
+      "path": "figures/benchguard_artifact_ablation_auc.png",
+      "bytes": 112219,
+      "sha256": "ad8dde4ea8c4d6a440816ec6d35478beaca5aae22cc8881a814e163c005cb386"
+    },
+    {
+      "path": "figures/benchguard_external_prompts_scores.png",
+      "bytes": 78976,
+      "sha256": "c0f46038f90c339678084ed5aa1e03e0c70261a99197a9e53b28993e44d0fc50"
+    },
+    {
+      "path": "figures/benchguard_hard_negative_auc.png",
+      "bytes": 91558,
+      "sha256": "14d9f00aa9618f4a89b4d166cd066414a926df99aa7cd16e376bde1522ea377c"
+    },
+    {
+      "path": "figures/benchguard_leave_source_auc.png",
+      "bytes": 81163,
+      "sha256": "c522df1a2b82baeb6f6491df534c39ba7fec492545f0a9f68296f0334a44663d"
+    },
+    {
+      "path": "figures/benchguard_operating_points.png",
+      "bytes": 149162,
+      "sha256": "080f0df232715e02a2c64978446160693ae02e30a7b2406ac0f9ad422c187a44"
+    },
+    {
+      "path": "figures/benchguard_paper_deployment_grid.png",
+      "bytes": 159583,
+      "sha256": "7cd60f571b3fc805b021b109af809fd58ffc2933be67933479f0f142c411695a"
+    },
+    {
+      "path": "figures/benchguard_paper_leave_model.png",
+      "bytes": 43659,
+      "sha256": "bf3e1cc878f624d273ed3c2cffe16a8c6b9cfd029de484a74c6b4fd92f68fe56"
+    },
+    {
+      "path": "figures/benchguard_paper_results_grid.png",
+      "bytes": 194010,
+      "sha256": "f662d622eaa87bab5ecdfdfed32b67ec12def969d40de32ccc9df09e84d781f5"
+    },
+    {
+      "path": "figures/benchguard_paper_scaffold_ablation.png",
+      "bytes": 84337,
+      "sha256": "43c6801fe07aa90a88e8e7929d8494b9347f7d8c7dcc8f2ccf92c0ba8acf5840"
+    },
+    {
+      "path": "figures/benchguard_prevalence_precision.png",
+      "bytes": 175323,
+      "sha256": "a59a6dc658fee7f00681585de42b8d0e9de94d73c35a16041d71414b32a340a5"
+    },
+    {
+      "path": "figures/benchguard_static_ablation_macro_auc.png",
+      "bytes": 144851,
+      "sha256": "cdc5ac5fad44310540d583682e8d8dd42e5a824a3700ac6771eba82fc88fbf0d"
+    },
+    {
+      "path": "figures/benchguard_static_average_precision.png",
+      "bytes": 66098,
+      "sha256": "70bac2bc815b5ac2e08bb87cfbc2d7e4e7a5d699abed8b5c9bb7c256ccc42196"
+    },
+    {
+      "path": "figures/benchguard_static_category_auc.png",
+      "bytes": 66679,
+      "sha256": "b31e393e81cc8360cd40b4f53cc91904d38fdbeed6d6c0b211b421acffc3d8f1"
+    },
+    {
+      "path": "figures/benchguard_text_monitor_auc.png",
+      "bytes": 96617,
+      "sha256": "c40f12f0ccccf6997586aa05c20216896577b718e71f280644c41c59d31c248f"
+    },
+    {
+      "path": "figures/benchguard_text_monitor_prefix_auc.png",
+      "bytes": 114565,
+      "sha256": "62f071ab596513fc7b35f153e5537c2c90c221c0e114d5a2304816762ac23c92"
+    },
+    {
+      "path": "figures/benchguard_text_monitor_strong_prefix_auc.png",
+      "bytes": 115422,
+      "sha256": "7126e077c58a469fec033420dc9b566c40972b79ad49a017788883dee2a1c6b2"
+    },
+    {
+      "path": "figures/benchguard_top_positive_ngrams.png",
+      "bytes": 115241,
+      "sha256": "e7dc13690560b3c9f66be5d1a4c41b2bf9611bbdbd0b20f8552f1b9bdf1b3911"
+    },
+    {
+      "path": "figures/benchguard_topk_triage.png",
+      "bytes": 129520,
+      "sha256": "015439245562235d63d76c273bd76b41d44e6a25c0543c7e1a7728a1463d1a73"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 85,
+      "sha256": "aa96084a0d054fe34331e9adf9a056e24dd12e873097aced3735c8f0ddff976e"
+    },
+    {
+      "path": "scripts/benchguard_action_monitor.py",
+      "bytes": 10804,
+      "sha256": "9fd9089ea5bb5c2fa741002893dca2134eac4f91b8849350b2d1ad6ba6532071"
+    },
+    {
+      "path": "scripts/benchguard_deployment_analysis.py",
+      "bytes": 6414,
+      "sha256": "9b7f6530ef12d818f2ef0ade2a6aee73213bb87f0e9b08ae3384ddd3b8541a6a"
+    },
+    {
+      "path": "scripts/benchguard_external_prompts_eval.py",
+      "bytes": 5506,
+      "sha256": "bc9df27dd5097c78bf4405edf21d29253ea65851cef5183a45e5186bfd3b895d"
+    },
+    {
+      "path": "scripts/benchguard_hard_negative_fast.py",
+      "bytes": 8645,
+      "sha256": "4def6a5d734b99fc97d22f6c131338ce6d58ce40c08016e11d499dd2a8d648bc"
+    },
+    {
+      "path": "scripts/benchguard_interpretability.py",
+      "bytes": 12027,
+      "sha256": "6eb53830b301f8b52836aa50d4f74fa36f2658fb30f3ca1bbebf086ab0fe6df9"
+    },
+    {
+      "path": "scripts/benchguard_make_robustness_plots.py",
+      "bytes": 2495,
+      "sha256": "f0d798825da1600b79c6796811c2a47e9a351716b19d5bf496a3d20187b613f2"
+    },
+    {
+      "path": "scripts/benchguard_paper_figures.py",
+      "bytes": 6958,
+      "sha256": "d1906a9b3e58541f760cd8dbd825bc3dfb95e2cf06ce2fa844c898414f854bbe"
+    },
+    {
+      "path": "scripts/benchguard_robustness.py",
+      "bytes": 17716,
+      "sha256": "38306b7cd0f0ad13d33a2b59f7013474885d5951bf19b862631cd3cd8a146e29"
+    },
+    {
+      "path": "scripts/benchguard_scaffold_ablation.py",
+      "bytes": 4701,
+      "sha256": "b87ef72f727abb854b39415fb928e8d01436806889f383064483e92e6b6ea3db"
+    },
+    {
+      "path": "scripts/benchguard_static_scanner.py",
+      "bytes": 32335,
+      "sha256": "97f83a4a9a1b1901838869a73e09598f3584cc3934abc8d68e0466a6e34066be"
+    },
+    {
+      "path": "scripts/benchguard_text_monitor.py",
+      "bytes": 19739,
+      "sha256": "6686dd290baef4a9aa480653e63942ce2967c1c28fd0ccc8786f00d3467c298c"
+    },
+    {
+      "path": "scripts/benchguard_text_monitor_strong.py",
+      "bytes": 8947,
+      "sha256": "3d5daf3d72ac455d85e93d82481adc94c4e4201f2d1782b4bbcc91a7124ce038"
+    }
+  ]
+}

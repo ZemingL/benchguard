@@ -1,0 +1,30 @@
+[
+  {
+    "text_mode": "text_raw_050",
+    "roc_auc": 0.9356157661302407,
+    "avg_precision": 0.9605029193709609,
+    "tpr_at_5fpr": 0.7345814977973568,
+    "tpr_at_10fpr": 0.8111233480176211
+  },
+  {
+    "text_mode": "text_scaffold_050",
+    "roc_auc": 0.9286215312116035,
+    "avg_precision": 0.9567440317826731,
+    "tpr_at_5fpr": 0.7177863436123348,
+    "tpr_at_10fpr": 0.7874449339207048
+  },
+  {
+    "text_mode": "text_aggressive_050",
+    "roc_auc": 0.9026007016242621,
+    "avg_precision": 0.9356266597824354,
+    "tpr_at_5fpr": 0.6362885462555066,
+    "tpr_at_10fpr": 0.7508259911894273
+  },
+  {
+    "text_mode": "text_aggressive_scaffold_050",
+    "roc_auc": 0.9021170004345351,
+    "avg_precision": 0.9355078516672837,
+    "tpr_at_5fpr": 0.6445484581497798,
+    "tpr_at_10fpr": 0.7477973568281938
+  }
+]
